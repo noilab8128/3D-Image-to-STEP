@@ -1,0 +1,43 @@
+{
+    "description": "Example datasheet for a mounting bracket",
+    "parts": [
+        {
+            "shape": "rectangle",
+            "width": 80,
+            "height": 50,
+            "depth": 5,
+            "center": [0, 0]
+        },
+        {
+            "shape": "rectangle",
+            "width": 30,
+            "height": 20,
+            "depth": 15,
+            "center": [25, 15],
+            "operation": "union"
+        }
+    ],
+    "holes": [
+        {
+            "diameter": 5,
+            "center": [10, 10],
+            "depth": null
+        },
+        {
+            "diameter": 5,
+            "center": [-10, 10],
+            "depth": null
+        },
+        {
+            "diameter": 5,
+            "center": [10, -10],
+            "depth": null
+        },
+        {
+            "diameter": 5,
+            "center": [-10, -10],
+            "depth": null
+        }
+    ]
+}
+
